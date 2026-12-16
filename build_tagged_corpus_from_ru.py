@@ -10,7 +10,7 @@ import sqlite_utils
 from tqdm import tqdm
 import transformers
 
-INPUT_PARQUET = "sakha-rusiian.parquet"
+INPUT_PARQUET = "sakha-russian.parquet"
 MODEL_DIR = "./opus-mt-ru-en-ct2"
 RU_CACHE_FILE = Path("ru_en_cache.json")
 TAG_CHECKPOINT_JSONL = Path("tagged_checkpoint.jsonl")
