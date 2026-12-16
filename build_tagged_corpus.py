@@ -6,7 +6,7 @@ import pandas as pd
 import sqlite_utils
 from tqdm import tqdm
 
-INPUT_PARQUET = "sakha_latin_en.parquet"  # Ensure 'sah', 'sakha_latin', 'english' exist
+INPUT_PARQUET = "sakha-russian.parquet"  # Ensure 'sah', 'sakha_latin', 'english' exist
 DB_PATH = "sakha_tagged_corpus.db"
 CHECKPOINT_JSONL = Path("tagged_checkpoint.jsonl")
 
